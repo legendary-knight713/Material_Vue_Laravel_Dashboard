@@ -1,14 +1,17 @@
 
 # Vue Material Admin
 
+
 [![CircleCI](https://circleci.com/gh/tookit/vue-material-admin/tree/dev.svg?style=svg)](https://circleci.com/gh/tookit/vue-material-admin/tree/dev)
 
+English | [简体中文](./README.zh-CN.md) 
+
 ## Plan and features
-* will create a new template by vue-cli 3.x 
-* will remove some useless code because of the vuetify framework updates  
-* may add vue-nuxt support
-* may add vuex support and sample code
-* will refactor the whole code
+* add vuex support and sample code
+* add i18n support
+* refactor media page
+* reffactor mail page
+* add mock api
 
 ## Introduction
 Vue Material Admin Template is a [Vue](https://vuejs.org/index.html/) Based Material Design Admin Template.
@@ -16,8 +19,7 @@ And use [Vuetifyjs](https://vuetifyjs.com/) as base framework.
 Vuetify is Awesome.
 
 ## Demo
-[http://vma.isocked.com/#/dashboard] (Old) 
-[http://dev-vma.isocked.com/#/dashboard] (dev) 
+[http://vma.isocked.com/#/dashboard]
 ## Preview
 ![Preivew](http://vma.isocked.com//static/preview/01_preview.png)
 
@@ -33,7 +35,7 @@ Vuetify is Awesome.
 │   ├── router
 │   ├── util
 │   ├── theme
-│   │   ├── default.styl
+│   │   ├── default.sass
 │   └── App.vue
 │   └── event.js
 │   └── main.js
