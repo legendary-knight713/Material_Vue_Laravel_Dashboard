@@ -100,6 +100,7 @@ export default {
   components: {
     NotificationList
   },
+  props: {},
   data() {
     return {
       profileMenus: [
