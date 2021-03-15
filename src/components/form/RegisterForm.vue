@@ -1,8 +1,6 @@
 <template>
   <v-card :loading="loading" tile>
-    <v-toolbar tile dark color="primary">
-      <v-toolbar-title> {{ formTitle }}</v-toolbar-title>
-    </v-toolbar>
+    <v-subheader>Register a new user for chat</v-subheader>
     <v-divider />
     <v-card-text>
       <v-form ref="form" v-model="valid">
