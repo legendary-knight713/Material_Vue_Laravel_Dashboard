@@ -1,1 +1,1 @@
-<template>account</template>
+<template></template>
